@@ -1,0 +1,25 @@
+pipeline {
+    agent any
+
+    stages
+    {
+        stage('continuous download')
+        {
+            steps {
+                echo 'continuous download'
+            }
+        }
+        
+        stage('continious bulid') {
+            steps {
+                echo 'continuous bulid'
+            }
+        }
+        stage('continious testing') {
+            steps {
+                echo 'continuous testing'
+            }
+        }
+    }
+}
+
